@@ -11,3 +11,21 @@ In the right and menu:
 
 ### Add a complex package containing several sub-components
 Double-click on the package in the library, then each successive left click will place the next sub-component in the package.
+
+### Name the components
+Whenever you see a `...?...`, it needs to be named.
+You got two ways to do so:
+
+1) The simple way:
+`Tools > Annotate Schematics Quietly...`
+
+2) The hard way:
+`Tools > Annotate Schematics... > Update Changes List > Accept Changes (Create ECO) > Execute Changes`
+
+### Add basic components
+In the `Miscellaneous Devices` library, you can find all the most basic components:
+
+- `Cap`
+- Resistor: `Res1`
+- 2-pins Header: `Header 2`
+- 3-pins Header: `Header 3`
