@@ -36,6 +36,13 @@ If you still see a big red rectangle, it means you did not remove the room as ad
 ### Modify the size of the board
 
 ### Ground plane
+In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid and connect to net `GND`.
+After closing the window, you can place all the vertices with a left click and close the shape with a right click.
+
+If you want to update it, you can go in `Tools > Polygon Pours > Repour`.
+
+If you ever want to hide the polygon for a while, you can do so by _shelving_ it.
+Select it, then go in `Tools > Polygon Pours > Shelve 1 Polygon(s)`. You can restore it in the same menu.
 
 ### Change rules
 
