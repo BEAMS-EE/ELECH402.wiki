@@ -1,1 +1,53 @@
-Create and link a PCB with the correct schematics.
+## Creation and modification of the board
+
+### Add a PCB to the project
+You have two choices:
+1) The fast and later-way-harder-way:
+- On the left hand side, select `Projects` to show the panel.
+- The  Right click on your project > `Add new to project` > `PCB`
+
+2) The slower but way-easier-way:
+- On the left hand side, select `Files` to show the panel.
+- On the bottom of the panel, select `PCB Board Wizard...` and apply the project's guidelines.
+
+For the H402 project, board size: 7cmx7cm (2756mil x 2756mil)
+
+For the H314 project, board size: 5cmx5cm (1968mil x 1968mil)
+
+For H402 and H314 projects:
+- Through-hole components
+- One track between two adjacent pads
+- Minimum track size: 
+- Minimum Clearance: 
+
+### Import the changes from the schematics
+First save your project, then go to `Design` > `Import Changes from <your project name>`.
+If you see an error stating "Cannot locate Document", you probably forgot to save your project.
+
+In the newly opened window, select all the components you want to add to you board.
+In particular, you may want to deselect `Room`.
+
+After that, click `Execute Changes` and move everything on the big black box.
+
+If you still see a big red rectangle, it means you did not remove the room as advised. Delete it.
+
+
+
+### Modify the size of the board
+
+### Ground plane
+
+### Change rules
+
+### Panelise boards
+
+## Placement and routing
+During our projects, we will only route on the **bottom layer** which default colour is blue.
+If at any point, your traces are not blue, you are probably using the wrong layer.
+To route on the bottom layer, simply select it at the bottom of the Altium window.
+
+### Change the layer of a track
+Right click on a track, then go to `properties` and change the layer.
+
+### Select multiple tracks
+`Edit > Find Similar Objects`, then select one of the tracks you want and set the search criteria.
