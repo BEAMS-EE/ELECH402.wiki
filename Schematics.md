@@ -44,3 +44,6 @@ The potentiometer can be found in the `ELECH402` library, under the name `Rpot`
 Sometimes, it may happen that you don't want the design tool to complain about an unconnected node during the DRC.
 You can do so by marking said node using the ![no-erc](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/no-erc.png) in the toolbar.
 
+### Flip/rotate
+While holding a component with the left click, `x` and `y` flips the component, and `space` rotates it.
+
