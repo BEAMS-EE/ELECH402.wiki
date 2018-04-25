@@ -45,6 +45,7 @@ If you ever want to hide the polygon for a while, you can do so by _shelving_ it
 Select it, then go in `Tools > Polygon Pours > Shelve 1 Polygon(s)`. You can restore it in the same menu.
 
 ### Change rules
+All the rules can be changed in `Design > Rules...`
 
 ### Panelise boards
 
