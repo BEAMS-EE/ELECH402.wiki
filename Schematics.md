@@ -24,8 +24,15 @@ You got two ways to do so:
 
 ### Add basic components
 In the `Miscellaneous Devices` library, you can find all the most basic components:
-
-- `Cap`
+- Capacitor: `Cap`
 - Resistor: `Res1`
 - 2-pins Header: `Header 2`
 - 3-pins Header: `Header 3`
+
+In `Miscellaneous Connectors`:
+- Test point: `Socket`
+
+In the toolbar, you can find:
+- Ground
+
+The potentiometer can be found in the `ELECH402` library, under the name `Rpot`
