@@ -59,3 +59,6 @@ Right click on a track, then go to `properties` and change the layer.
 
 ### Select multiple tracks
 `Edit > Find Similar Objects`, then select one of the tracks you want and set the search criteria.
+
+### Write stuff on the board
+If you want add indications on the board, write them on the silk layer.
