@@ -35,6 +35,12 @@ In `Miscellaneous Connectors`:
 In the toolbar, you can find:
 - Ground: ![ground](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/ground.png)
 - Supply voltage: ![vcc](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/vcc.png)
+
 After adding the supply voltage connector to the design, it is wise to change its name to `VDD` or `VSS`.
 
 The potentiometer can be found in the `ELECH402` library, under the name `Rpot`
+
+### Ignore an unconnected node
+Sometimes, it may happen that you don't want the design tool to complain about an unconnected node during the DRC.
+You can do so by marking said node using the ![no-erc](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/no-erc.png) in the toolbar.
+
