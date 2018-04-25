@@ -35,6 +35,8 @@ If you still see a big red rectangle, it means you did not remove the room as ad
 
 ### Modify the size of the board
 
+### Edit the shape of the board
+
 ### Ground plane
 In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid and connect to net `GND`.
 After closing the window, you can place all the vertices with a left click and close the shape with a right click.
@@ -62,3 +64,12 @@ Right click on a track, then go to `properties` and change the layer.
 
 ### Write stuff on the board
 If you want add indications on the board, write them on the silk layer.
+
+### Auto-route a layer
+
+### Easily switch transistors in a layer
+
+### Change tracks width
+1) For tracks already routed
+
+2) While routing
