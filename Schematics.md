@@ -33,6 +33,8 @@ In `Miscellaneous Connectors`:
 - Test point: `Socket`
 
 In the toolbar, you can find:
-- Ground
+- Ground: ![ground](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/ground.png)
+- Supply voltage: ![vcc](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/vcc.png)
+After adding the supply voltage connector to the design, it is wise to change its name to `VDD` or `VSS`.
 
 The potentiometer can be found in the `ELECH402` library, under the name `Rpot`
