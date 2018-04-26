@@ -50,3 +50,13 @@ While holding a component with the left click, `x` and `y` flips the component, 
 ### Move a component with its cables
 `CTRL + left click`
 
+
+### Easily switch transistors in a package
+To help routing, you may want to switch transistors in the same package.
+
+Select a transistor, then right click and select `properties`.
+In the top left `Properties` area, you can use the `<` and `>` arrows to change the part of the component in the package.
+
+Beware that it does not change the other parts in the package, so make sure that you do not have the same sub-component twice.
+
+If you already have a PCB linked to the project, you can import those changes via `Design > Import Changes from <your project>`. Then, only select the changes you want to import.
