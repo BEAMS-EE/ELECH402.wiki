@@ -17,8 +17,8 @@ For the H314 project, board size: 5cmx5cm (1968mil x 1968mil)
 For H402 and H314 projects:
 - Through-hole components
 - One track between two adjacent pads
-- Minimum track size: 
-- Minimum Clearance: 
+- Minimum track size: 20mil
+- Minimum Clearance: 30mil
 
 ### Import the changes from the schematics
 First save your project, then go to `Design` > `Import Changes from <your project name>`.
@@ -49,7 +49,7 @@ Select it, then go in `Tools > Polygon Pours > Shelve 1 Polygon(s)`. You can res
 ### Change rules
 All the rules can be changed in `Design > Rules...`
 
-### Panelise boards
+### Embedded Board Array
 
 ## Placement and routing
 During our projects, we will only route on the **bottom layer** which default colour is blue.
@@ -71,6 +71,13 @@ When you want to auto-route all the nets, you may need to change the routing pro
 Go in `Auto-route > All...`, then click the `Edit Layer Directions ...` button. There, you can set the top layer to `not used`.
 
 ### Change tracks width
-1) For tracks already routed
+1) For tracks already routed: In track's properties.
 
-2) While routing
+2) While routing: `Shift + W`
+
+Note that you can only interactively change the width in the range set in the design rules.
+
+### Change the design rules
+`Design > Rules...`
+
+Some interesting rules are set in `Routing > Width > Width` and `Electrical > Clearance > Clearance`.
