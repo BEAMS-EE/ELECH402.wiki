@@ -38,7 +38,7 @@ If you still see a big red rectangle, it means you did not remove the room as ad
 ### Edit the shape of the board
 
 ### Ground plane
-In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid and connect to net `GND`.
+In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid, connect it to net `GND` and route it on the bottom layer.
 After closing the window, you can place all the vertices with a left click and close the shape with a right click.
 
 If you want to update it, you can go in `Tools > Polygon Pours > Repour`.
@@ -69,8 +69,6 @@ If you want add indications on the board, write them on the silk layer.
 When you want to auto-route all the nets, you may need to change the routing profile to use only the relevant layers.
 
 Go in `Auto-route > All...`, then click the `Edit Layer Directions ...` button. There, you can set the top layer to `not used`.
-
-### Easily switch transistors in a layer
 
 ### Change tracks width
 1) For tracks already routed
