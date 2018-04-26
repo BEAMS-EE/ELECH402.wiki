@@ -66,6 +66,9 @@ Right click on a track, then go to `properties` and change the layer.
 If you want add indications on the board, write them on the silk layer.
 
 ### Auto-route a layer
+When you want to auto-route all the nets, you may need to change the routing profile to use only the relevant layers.
+
+Go in `Auto-route > All...`, then click the `Edit Layer Directions ...` button. There, you can set the top layer to `not used`.
 
 ### Easily switch transistors in a layer
 
