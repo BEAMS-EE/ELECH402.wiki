@@ -11,7 +11,5 @@ In the setup, choose the following settings:
   - GM1 (Mechanical 1) if you defined a contour for the board
 
 You also need to export the holes.
-Go to `Files > 
-
-
-### Export the plan
+Go to `Files > Fabrication Outputs > NC Drill Files` and choose the same precision as for the Gerber file (millimeters and 4:4).
+The resulting file is a  `.txt` in the project folder.
