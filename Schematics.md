@@ -47,3 +47,6 @@ You can do so by marking said node using the ![no-erc](https://raw.githubusercon
 ### Flip/rotate
 While holding a component with the left click, `x` and `y` flips the component, and `space` rotates it.
 
+### Move a component with its cables
+`CTRL + left click`
+
