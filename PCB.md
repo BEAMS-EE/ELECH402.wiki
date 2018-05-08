@@ -34,8 +34,10 @@ If you still see a big red rectangle, it means you did not remove the room as ad
 
 
 ### Modify the size of the board
+TODO
 
 ### Edit the shape of the board
+TODO
 
 ### Ground plane
 In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid, connect it to net `GND` and route it on the bottom layer.
@@ -50,6 +52,7 @@ Select it, then go in `Tools > Polygon Pours > Shelve 1 Polygon(s)`. You can res
 All the rules can be changed in `Design > Rules...`
 
 ### Embedded Board Array
+TODO
 
 ## Placement and routing
 During our projects, we will only route on the **bottom layer** which default colour is blue.
@@ -81,3 +84,6 @@ Note that you can only interactively change the width in the range set in the de
 `Design > Rules...`
 
 Some interesting rules are set in `Routing > Width > Width` and `Electrical > Clearance > Clearance`.
+
+### Change distance units
+`Q`
