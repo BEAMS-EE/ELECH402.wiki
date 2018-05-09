@@ -33,11 +33,9 @@ If you still see a big red rectangle, it means you did not remove the room as ad
 
 
 
-### Modify the size of the board
-TODO
+### Modify the size and shape of the board
+First get in `View > Board Planning Mode`, then in `Design > Edit Board Shape`.
 
-### Edit the shape of the board
-TODO
 
 ### Ground plane
 In the toolbar, select `Place Polygon Plane` ![polygon-plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/polygon-plane.png). Set it to solid, connect it to net `GND` and route it on the bottom layer.
