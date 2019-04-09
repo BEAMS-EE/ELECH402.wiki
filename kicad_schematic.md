@@ -1,0 +1,54 @@
+In this window, you will place components, connect them together and associated PCB footprints with those.
+
+## First start of the program
+If you are starting the program for the first time, you may see a message window about `Configure Global Symbol Library Table`.
+You can simply accept the default settings and go on with your work.
+
+## Place a component
+KiCad calls the components **symbols**.
+To place a symbol, select the appropriate item from the `Place` menu, or click the ![kicad_place_symbol](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_place_symbol.png) in the rightern toolbar.
+
+A search window will appear. Start typing the name of the component you want to place to find it in the list. Select your component and place it in the schematic.
+
+## Connect components
+In general, a wire will suffice to interconnect your components.
+
+## Annotate the components
+When you place a component, you will see a `?` next to its name.
+This means the component does not have a unique identifier yet.
+To automatically assign those IDs, you can go to `Tools > Annotate Schematic...`
+When you are happy with the settings, click `Annotate`
+
+## Associate PCB footprints to the components
+This step is essential as it will tell KiCad which footprint to use for all your components, when it will need to place them on a PCB layout.
+
+This tool can be found in `Tools > Assign footprints...`, or by clicking the ![kicad_assign_footprint](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_assign_footprint.png) in the toolbar.
+
+A new window will appear with three panels, from left to right: component types, your components and the footprints corresponding to your selection.
+You can filter those using the tollbar.
+
+![kicad_fp_keyword](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_fp_keyword.png) Filter based on your schematic component keywords. For example, if you have a capacitor, the rightern panel will only show you capacitor traces.
+
+![kicad_fp_library](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_fp_library.png) Filter based on your selection in the leftern panel. For example, if you only want through hole capacitors, select `Capacitor_THT`.
+
+Upon selecting one footprint in the rightern panel, a description will appear on the bottom of the window. Use it to find the appropriate footprint you want to use.
+
+
+## Design Rules Check (DRC)
+
+
+## Generate the netlist
+Generate the netlist of your schematic by going into `Tools > Generate Netlist File...`
+It will be necessary for the next step: place and route the components on the PCB.
+
+## Keyboard shorcuts
+An exhaustive list can be found under `Preferences > General options > Controls`
+Here are some of the most common:
+
+- Place a part: `A`
+- Mirror a component around its X axis: `X`
+- Mirror a component around its Y axis: `Y`
+- Rotate a component: `R`
+- Begin a wire: `W`
+- Add a label: `L`
+- Place a no-connect flag: `Q`
