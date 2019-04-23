@@ -14,3 +14,6 @@ Whenever you changed something in the schematic, you can update the PCB in `Tool
 ## How to update a footprint
 You can update it from the schematic, then simply go to `Tools > Update PCB from schematic...`
 
+## How to change a footprint from the PCB view
+You can double click a footprint to display its properties.
+In the first tab, you can edit the footprint, either of this component only, or of all similar components, by clicking the `Change Footprint` button.
