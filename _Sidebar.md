@@ -5,6 +5,6 @@
   * [Troubleshooting](https://github.com/BEAMS-EE/ELECH402/wiki/Troubleshooting)
 * [KiCad](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-project)
 	* [Schematic](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-schematic)
-	* [Create a custom part](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-project)
+	* [Create a custom part](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-create-a-new-component)
 	* [PCB](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-PCB)
 	* [Export](https://github.com/BEAMS-EE/ELECH402/wiki/KiCad:-project)
