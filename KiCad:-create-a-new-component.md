@@ -27,3 +27,16 @@ For example, this is what the part B of the ALD1116 is supposed to look like:
 ![kicad_ald1116_part_B](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_ald1116_part_B.png)
 
 ## Create a new footprint for the PCB
+Open the footprint editor ![kicad_footprint_button](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_footprint_button.png).
+You can either draw a new footprint from scratch or import an existing one.
+For the ALD1116, we simply want to edit a 2x4 socket.
+
+Load a `PinSocket_2x04_P2.54mm_Vertical` from the library ![kicad_footprint_load_library](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_footprint_load_library.png).
+
+You then need to change its pin to reflect what you want to build, i.e. have the first pin top left and increment them counter-clockwise.
+
+![kicad_ald1116_footprint](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_ald1116_footprint.png)
+
+
+When you are satisfied with the result, export the new footprint ![kicad_footprint_export](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_footprint_export.png).
+You can even create a new library ![kicad_footprint_new_library](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_footprint_new_library.png).
