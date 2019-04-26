@@ -35,11 +35,17 @@ Upon selecting one footprint in the rightern panel, a description will appear on
 
 
 ## Design Rules Check (DRC)
+In order to check that verything is correctly connected, run a DRC with ![kicad_drc_button](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_drc_button.png) 
 
 
 ## Generate the netlist
 Generate the netlist of your schematic by going into `Tools > Generate Netlist File...`
 It will be necessary for the next step: place and route the components on the PCB.
+
+
+## Import a symbol library
+If you want to import a custom components library, go to `Preferences > Manage Symbol Libraries...`, then click on `Browse Libraries` to find the appropriate `.lib` file.
+
 
 ## Keyboard shorcuts
 An exhaustive list can be found under `Preferences > General options > Controls`
@@ -52,3 +58,13 @@ Here are some of the most common:
 - Begin a wire: `W`
 - Add a label: `L`
 - Place a no-connect flag: `Q`
+
+
+## Common components used in the labs
+Here are some of the most common components used in the labs.
+
+ - Resistor: `R`
+ - Potentiometer: `R_POT`
+ - Capacitor: `C`
+ - Single pin: `Conn_01x01`
+ - Three pins: `Conn_01x03`
