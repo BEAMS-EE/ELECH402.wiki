@@ -76,3 +76,5 @@ Here are some of the most common footprints for the components used in the lab.
  - Square capacitor: `Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm`
  - Potentiometer with screw on the side: `Potentiometer_THT:Potentiometer_Bourns_3296X_Horizontal`
  - Single pin: `Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Horizontal`
+ - Dual pins: `Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical`
+ - Three pins: `Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical`
