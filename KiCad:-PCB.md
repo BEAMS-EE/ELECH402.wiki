@@ -21,6 +21,13 @@ Then draw a shape around your design using graphic lines ![kicad_pcb_polygon](ht
 
 
 ## Ground plane
+It is good practice to connect the ground network to a plane rather than a simple signal wire.
+To do so, select the layer on which you want to place your plane (e.g. B.Cu) and add a filled zone ![kicad_pcb_plane](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_pcb_plane.png).
+
+Upon your first click, a window will appear, asking you to choose to which net you want to connect your plane. In general, you will want to select `GND`.
+Then draw a polygon roughly the size of your PCB.
+
+To ease further routing, unfill the zone by right-clicking it and selecting `Zones > Unfill`. You can fill it again later.
 
 
 ## How to update a footprint
