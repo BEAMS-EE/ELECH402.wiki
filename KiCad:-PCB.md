@@ -37,3 +37,10 @@ You can update it from the schematic, then simply go to `Tools > Update PCB from
 ## How to change a footprint from the PCB view
 You can double click a footprint to display its properties.
 In the first tab, you can edit the footprint, either of this component only, or of all similar components, by clicking the `Change Footprint` button.
+
+
+## Move all the nets to another layer
+Select all the elements on your PCB, then right-click anywhere on your pcb and go to `Select > Filter Selection...`
+If you only want to keep the tracks, uncheck all the other items and accept.
+When you're happy with your selection, right-click anywhere and go to `Properties...`
+There you can change the layer of your selection.
