@@ -78,3 +78,5 @@ Here are some of the most common footprints for the components used in the lab.
  - Single pin: `Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical`
  - Dual pins: `Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical`
  - Three pins: `Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical`
+ - 14-pin DIP package: `Package_DIP:DIP-14_W7.62mm`
+ - 8-pin DIP package: `Package_DIP:DIP-8_W7.62mm`
