@@ -80,3 +80,4 @@ Here are some of the most common footprints for the components used in the lab.
  - Three pins: `Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical`
  - 14-pin DIP package: `Package_DIP:DIP-14_W7.62mm`
  - 8-pin DIP package: `Package_DIP:DIP-8_W7.62mm`
+ - Test point: `Potentiometer_THT:Potentiometer_Bourns_3296X_Horizontal`
