@@ -72,12 +72,18 @@ Here are some of the most common components used in the labs.
 ## Common footprints used in the labs
 Here are some of the most common footprints for the components used in the lab.
 
- - Resistor: `Resistor_THT:R_Axial_DIN207_L6.3mm_D2.5mm_P10.16mm_Horizontal`
+ - Resistor 100 ohms: `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal`
+ - Resistor 100 kohms: `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal`
  - Square capacitor: `Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm`
+ - Electrolytic capacitor 1µF: `???`
+ - Electrolytic capacitor 220nF: `???`
+ - Red LED: `LED_THT:LED_D5.0mm`
  - Potentiometer with screw on the side: `Potentiometer_THT:Potentiometer_Bourns_3296X_Horizontal`
+ - Potentiometer with large screw on top (Bourne): `Potentiometer_THT:Potentiometer_Bourns_PTV09A-1_Single_Vertical`
  - Single pin: `Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical`
  - Dual pins: `Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical`
  - Three pins: `Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical`
+ - 16-pin DIP package: `Package_DIP:DIP-16_W7.62mm`
  - 14-pin DIP package: `Package_DIP:DIP-14_W7.62mm`
  - 8-pin DIP package: `Package_DIP:DIP-8_W7.62mm`
- - Test point: `Potentiometer_THT:Potentiometer_Bourns_3296X_Horizontal`
+ - Test point: `TestPoint_THTPad_D1.5mm_Drill0.7mm`
