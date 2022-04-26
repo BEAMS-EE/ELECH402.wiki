@@ -6,9 +6,10 @@ Whenever you changed something in the schematic, you can update the PCB in `Tool
 
 
 ## Format the board
-You need to set the outlines of the board in order to know the area available for your components.
+You need to set the outlines of the board in order to know the area available for your components. It is simply done by drawing lines on the `Edge.Cuts` layer.
 This step can be done before or after placing and routing the components.
 However, for the labs, you are advised to do it beforehand to make sure you respect the maximum dimensions.
+For "LED Ring" project, the PCB should not be larger than 10x6 cm.
 
 The outlines have to be drawn on the `Edge.Cuts` layer, so select it first in the rightern layer manager.
 Then draw a shape around your design using graphic lines ![kicad_pcb_polygon](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_pcb_polygon.png)
