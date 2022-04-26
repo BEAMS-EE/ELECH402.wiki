@@ -12,7 +12,9 @@ However, for the labs, you are advised to do it beforehand to make sure you resp
 For "LED Ring" project, the PCB should not be larger than 10x6 cm.
 
 The outlines have to be drawn on the `Edge.Cuts` layer, so select it first in the rightern layer manager.
-Then draw a shape around your design using graphic lines ![kicad_pcb_polygon](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_pcb_polygon.png)
+Then draw a shape around your design using graphic lines:
+
+ ![kicad_pcb_polygon](https://raw.githubusercontent.com/wiki/BEAMS-EE/ELECH402/images/kicad_pcb_polygon.png)
 
 
 ## Place the components
