@@ -1,1 +1,1 @@
-Welcome to the ELECH402 wiki!
+Welcome to the analogue electronics labs wiki!
