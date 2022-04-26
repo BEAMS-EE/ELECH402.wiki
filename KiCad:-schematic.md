@@ -72,7 +72,7 @@ Here are some of the most common components used in the labs.
 ## Common footprints used in the labs
 Here are some of the most common footprints for the components used in the lab.
 
- - Resistor 100 ohms: `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal` (pour une résistance placée verticalement) ou `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal` (placée horizontalement)
+ - Resistor 100 ohms: `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal` (for a resistor mounted vertically) or `Resistor_THT:R_Axial_DIN0414_L11.9mm_D4.5mm_P15.24mm_Horizontal` (mounted horizontally)
  - Resistor 100 kohms: `Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal`
  - Square capacitor: `Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm`
  - Electrolytic capacitor 1µF: `Capacitor_THT:CP_Radial_D5.0mm_P2.00mm`
