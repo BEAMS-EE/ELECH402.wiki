@@ -87,3 +87,10 @@ Here are some of the most common footprints for the components used in the lab.
  - 14-pin DIP package: `Package_DIP:DIP-14_W7.62mm`
  - 8-pin DIP package: `Package_DIP:DIP-8_W7.62mm`
  - Test point: `TestPoint_THTPad_D1.5mm_Drill0.7mm`
+
+## Disable simulator error when carrying out an ERC check.
+1. Open your KiCad project and select the "File" menu in the menu bar.
+2. Select "Schematic Setup" frome the drop-dawn menu to open the schematic settings window.
+3. In the schematic settings window, select the "Electrical Rules" tab.
+4. In the "Violation Severity" section, look for the "SPICE model issue" entry and select "Ignore" from the drop-down menu next to it.
+5. Click "Ok" to save the changes and close the schematic settings window.
